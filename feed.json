@@ -1,0 +1,105 @@
+{
+  "title": "Venturesteez",
+  "subtitle": "Sony camera edits",
+  "ratio": "0.5625",
+  "groups": {
+    "claude": "Claude",
+    "antigravity": "Antigravity"
+  },
+  "order": [
+    "claude",
+    "antigravity"
+  ],
+  "items": [
+    {
+      "title": "Open Up, Turn Away, Face Me",
+      "tag": "Claude · 1",
+      "tagAlt": false,
+      "short": "1",
+      "id": "sony-claude-v1",
+      "group": "claude",
+      "kind": "video",
+      "dur": 17.21,
+      "audio": true,
+      "w": 1080,
+      "h": 1920,
+      "shots": [
+        0.0,
+        2.68,
+        4.52,
+        5.92,
+        7.24,
+        10.08,
+        12.72,
+        14.56
+      ]
+    },
+    {
+      "title": "Floor to Face",
+      "tag": "Claude · 2",
+      "tagAlt": true,
+      "short": "2",
+      "id": "sony-claude-v2",
+      "group": "claude",
+      "kind": "video",
+      "dur": 11.12,
+      "audio": true,
+      "w": 1080,
+      "h": 1920,
+      "shots": [
+        0.0,
+        1.56,
+        3.0,
+        4.44,
+        5.84,
+        7.28,
+        8.68
+      ]
+    },
+    {
+      "title": "Open & Locked",
+      "tag": "Antigravity · 1",
+      "tagAlt": false,
+      "short": "1",
+      "id": "sony-antigravity-v1",
+      "group": "antigravity",
+      "kind": "video",
+      "dur": 11.12,
+      "audio": true,
+      "w": 1080,
+      "h": 1920,
+      "shots": [
+        0.0,
+        1.32,
+        2.44,
+        3.88,
+        6.32,
+        7.04,
+        8.84,
+        9.76
+      ]
+    },
+    {
+      "title": "Library Study",
+      "tag": "Antigravity · 2",
+      "tagAlt": true,
+      "short": "2",
+      "id": "sony-antigravity-v2",
+      "group": "antigravity",
+      "kind": "video",
+      "dur": 10.2,
+      "audio": true,
+      "w": 1080,
+      "h": 1920,
+      "shots": [
+        0.0,
+        0.92,
+        2.08,
+        4.08,
+        5.24,
+        7.56,
+        8.72
+      ]
+    }
+  ]
+}
